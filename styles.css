@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.hero{
+    background-image: url("img/faded-office.png");
+    background-size: cover;
+    background-position: center;
+
+    width: 100vw;
+    height: 100vh;
+
+    padding: 60px;
+
+    box-sizing: border-box;
+}
+
+h1{
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+h2{
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+#sublinhado{
+    text-decoration: underline;
+    text-decoration-color: #0ea5e9;
+    text-decoration-thickness: 5px;
+}
+
+button{
+    background-color: #0ea5e9;
+    color: white;
+
+    border: none;
+
+    padding: 15px 30px;
+
+    font-size: 18px;
+    font-weight: bold;
+}
